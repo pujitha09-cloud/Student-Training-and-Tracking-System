@@ -1,0 +1,26 @@
+
+# IntelliJ
+.idea/
+*.iml
+
+# Java / Maven
+target/
+.classpath
+.project
+.settings/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
